@@ -86,4 +86,9 @@ function addPost(p,save=true){const card=document.createElement('article');card.
 $('#postForm').addEventListener('submit',e=>{e.preventDefault();const p={fa:$('#postTitleFa').value,en:$('#postTitleEn').value,tag:$('#postTag').value,bodyFa:$('#postBodyFa').value,bodyEn:$('#postBodyEn').value,date:new Date().toLocaleDateString()};addPost(p);e.target.reset();});
 loadPosts();
 </script>
+<div style="text-align:center; margin:30px;">
+  <a href="lesson-today.html" style="background:#155e75;color:white;padding:15px 25px;border-radius:10px;text-decoration:none;">
+    📚 مشاهده درس آموزشی امروز
+  </a>
+</div>
 </body></html>
